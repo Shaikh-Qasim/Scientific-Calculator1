@@ -1,0 +1,46 @@
+<div class="calculator">
+  <div class="display">
+    <div class="equation">{{ equation() || ' ' }}</div>
+    <div class="result">{{ display() }}</div>
+  </div>
+  
+  <div class="buttons">
+    <!-- Scientific functions row 1 -->
+    <button class="btn scientific" (click)="clear()">AC</button>
+    <button class="btn scientific" (click)="backspace()">⌫</button>
+    <button class="btn scientific" (click)="inputFunction('sin(')">sin</button>
+    <button class="btn scientific" (click)="inputFunction('cos(')">cos</button>
+    <button class="btn scientific" (click)="inputFunction('tan(')">tan</button>
+    
+    <!-- Scientific functions row 2 -->
+    <button class="btn scientific" (click)="inputFunction('log(')">log</button>
+    <button class="btn scientific" (click)="inputFunction('ln(')">ln</button>
+    <button class="btn scientific" (click)="inputFunction('sqrt(')">√</button>
+    <button class="btn scientific" (click)="inputOperator('^')">x^y</button>
+    <button class="btn scientific" (click)="inputFunction('(')">(</button>
+    
+    <!-- Numbers and operations -->
+    <button class="btn scientific" (click)="inputFunction(')')">)</button>
+    <button class="btn operator" (click)="inputOperator('÷')">÷</button>
+    <button class="btn operator" (click)="inputOperator('×')">×</button>
+    <button class="btn operator" (click)="inputOperator('-')">-</button>
+    <button class="btn operator" (click)="inputOperator('+')">+</button>
+    
+    <button class="btn number" (click)="inputNumber('7')">7</button>
+    <button class="btn number" (click)="inputNumber('8')">8</button>
+    <button class="btn number" (click)="inputNumber('9')">9</button>
+    <button class="btn number" (click)="inputNumber('4')">4</button>
+    <button class="btn number" (click)="inputNumber('5')">5</button>
+    
+    <button class="btn number" (click)="inputNumber('6')">6</button>
+    <button class="btn number" (click)="inputNumber('1')">1</button>
+    <button class="btn number" (click)="inputNumber('2')">2</button>
+    <button class="btn number" (click)="inputNumber('3')">3</button>
+    <button class="btn number" (click)="inputNumber('0')">0</button>
+    
+    <button class="btn number" (click)="inputNumber('.')">.</button>
+    <button class="btn scientific" (click)="inputConstant('π')">π</button>
+    <button class="btn scientific" (click)="inputConstant('e')">e</button>
+    <button class="btn equals" (click)="calculate()">=</button>
+  </div>
+</div>
